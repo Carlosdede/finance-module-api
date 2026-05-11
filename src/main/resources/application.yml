@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: api-finance
+
+  profiles:
+    active: dev
+
+  config:
+    import: optional:file:.env[.properties]
